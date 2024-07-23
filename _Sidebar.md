@@ -1,7 +1,7 @@
 ## Deliverables
 
-- [**Deliverable 1:** Project definition and Software Requirements Specification](#)
-- [**Deliverable 2:** Solution design and Funcionality preview](#)
+- [**Deliverable 1:** Project definition](#)
+- [**Deliverable 2:** Solution design and Preview](#)
 - [**Deliverable 3:** MVP](#)
 - [**Deliverable 4:** MVP + Documentation](#)
 
