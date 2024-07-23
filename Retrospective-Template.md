@@ -1,6 +1,12 @@
 ## What should we continue doing?
- [answer here]
+ **Julian Valencia:** [answer here]
+ **Camilo Villa:** [answer here]
+ **Miguel Rendon:** [answer here]
 ## What should we stop doing?
- [answer here]
+ **Julian Valencia:** [answer here]
+ **Camilo Villa:** [answer here]
+ **Miguel Rendon:** [answer here]
 ## What did you like and dislike about your colleagues' attitudes?
-  [answer here]
+ **Julian Valencia:** [answer here]
+ **Camilo Villa:** [answer here]
+ **Miguel Rendon:** [answer here]
