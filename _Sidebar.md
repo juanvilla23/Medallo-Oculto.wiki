@@ -18,7 +18,7 @@
 ## Activities
 
 - [Team members](https://github.com/juanvilla23/Medallo-Oculto/wiki/Team-Members)
-
+- [Domain Model](#)
 ## Templates
 
 - [For weekly meetings](https://github.com/juanvilla23/Medallo-Oculto/wiki/Weekly-Template)
