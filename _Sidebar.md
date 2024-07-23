@@ -29,5 +29,5 @@
 
 ## Templates
 
-- [For weekly meetings](WeekT.md)
+- [For weekly meetings](https://github.com/juanvilla23/Medallo-Oculto/wiki/Weekly-Template)
 - [For retrospective meetings](#)
