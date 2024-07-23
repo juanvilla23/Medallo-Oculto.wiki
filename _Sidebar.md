@@ -17,7 +17,7 @@
 
 ## Activities
 
-- [Team members](#)
+- [Team members](https://github.com/juanvilla23/Medallo-Oculto/wiki/Team-Members)
 
 ## Templates
 
