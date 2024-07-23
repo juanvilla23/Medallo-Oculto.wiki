@@ -29,5 +29,5 @@
 
 ## Templates
 
-- [For weekly meetings](#)
+- [For weekly meetings](WeekT.md)
 - [For retrospective meetings](#)
