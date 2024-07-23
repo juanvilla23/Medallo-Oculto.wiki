@@ -1,9 +1,6 @@
 # Meeting Minutes
 ## Meeting Information
-**Meeting Date/Time:** meeting_date, meeting_time  
-**Meeting Purpose:** meeting_purpose  
-**Meeting Location:** meeting_location  
-**Note Taker:** note_taker  
+**Meeting Date/Time:** meeting_date    
 
 ## Attendees
 People who attended:
@@ -13,21 +10,35 @@ People who attended:
 
 ## Agenda Items
 
-Item | Description
----- | ----
-Agenda Item 1 | • <br>• <br>• <br>• <br>• 
-Agenda Item 2 | • <br>• <br>• <br>• <br>• 
+## Julian Valencia
+1. **What did you do last week?**
+    [answer here]
 
-## Discussion Items
-Item | Who | Notes |
----- | ---- | ---- |
-item | who | notes |
+2. **What will you do this week?**
+    [answer here]
 
+3. **Is there an obstacle?**
+    [answer here]
 
-## Action Items
-| Done? | Item | Responsible | Due Date |
-| ---- | ---- | ---- | ---- |
-| | item | who | due_date |
+## Camilo Villa
+1. **What did you do last week?**
+    [answer here]
+
+2. **What will you do this week?**
+    [answer here]
+
+3. **Is there an obstacle?**
+    [answer here]
+
+## Miguel Rendon
+1. **What did you do last week?**
+    [answer here]
+
+2. **What will you do this week?**
+    [answer here]
+
+3. **Is there an obstacle?**
+    [answer here]
 
 ## Other Notes & Information
 N/A
