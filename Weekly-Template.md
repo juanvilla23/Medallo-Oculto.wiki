@@ -8,8 +8,6 @@ People who attended:
 - Person B
 - Person C
 
-## Agenda Items
-
 ## Julian Valencia
 1. **What did you do last week?**
     [answer here]
