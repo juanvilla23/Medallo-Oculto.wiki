@@ -13,12 +13,3 @@
 
 This project is maintained by [julianvb03](https://github.com/julianvb03) [juanvilla23](https://img.shields.io/github/issues/tu_usuario/tu_repositorio)](https://github.com/juanvilla23) and [marendon1](https://img.shields.io/github/issues/tu_usuario/tu_repositorio)](https://github.com/marendonq).  
 Contributions, issues, and pull requests are welcome!
-
-
----
-
-#### Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu_usuario)
-
-</div>
