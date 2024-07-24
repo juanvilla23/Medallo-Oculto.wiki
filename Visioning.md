@@ -1,1 +1,1 @@
-![Visioning](https://github.com/juanvilla23/Medallo-Oculto/blob/main/Resources/Product-Vision-1.png?raw=true)
+![Not found](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Product-Vision-1.png?raw=true)
