@@ -6,6 +6,7 @@
 People who attended:
 - Juan Camilo Villa 
 - Julián Valencia
+- Miguel Rendon
 
 
 ## Julian Valencia
