@@ -4,9 +4,9 @@
 
 ## Attendees
 People who attended:
-- Person A
-- Person B
-- Person C
+- Juan Camilo Villa 
+- Julián Valencia
+
 
 ## Julian Valencia
 1. **What did you do last week?**
