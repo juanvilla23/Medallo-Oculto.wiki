@@ -10,25 +10,24 @@ People who attended:
 
 ## Julian Valencia
 1. **What did you do last week?**
-    [yo hice el diagrma de esquema de flujo, el entregable del  visioning, la estructura del proyecto ]
+    I made the flow diagram, the visioning deliverable, the project structure.
 
 2. **What will you do this week?**
-    [reunirme con el equipo los requirimientos funcionales de la aplicación]
+
+      I meet with the team to consider the functional requirements of the application.
 
 3. **Is there an obstacle?**
-    [el equipo no se pudo reunir completamente  para la calificación de los requirimientos
-El equipo esta teniendo problemas para agendar reuniones. ]
+    the team could not meet completely to weigh the requirements.
 
 ## Camilo Villa
 1. **What did you do last week?**
-    [Realice la documentación de mis historias de usuario]
+    I made the documentation  of the users stories of application.
 
 2. **What will you do this week?**
-    [Corregir las historias de usuario y calificar los requerimientos funcionales y programar una cita con el profesor para solucionar dudas]
+    I correct the user stories and qualify the functional requirements and schedule an appointment with the teacher to resolve doubts.
 
 3. **Is there an obstacle?**
-    [el equipo no se pudo reunir completamente  para la calificación de los requirimientos
-El equipo esta teniendo problemas para agendar reuniones. ]
+    the team could not meet completely to weigh the requirements.
 
 
 
