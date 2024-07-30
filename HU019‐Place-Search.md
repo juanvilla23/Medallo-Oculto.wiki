@@ -1,4 +1,5 @@
 **Description:**
+
 **As a user**, I want the ability to search for places, routes, and events using a search bar **so that** tourists can easily find specific references or create custom routes. This functionality will enhance the user experience by providing comprehensive and flexible search options. 
 
 **Criteria of acceptance:**
