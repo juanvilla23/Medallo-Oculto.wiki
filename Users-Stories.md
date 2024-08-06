@@ -6,10 +6,11 @@
 The user to be able to search places to add to route
 When the user selects all the places, they will be able to share their routes. | MUST |
 | US004 | **As an administrator**, I want to have the possibility to delete events **so that** the application remains update besides some event was canceled unexpectedly | - When the administrator wants to delete a event, the system will send a confirmation message to confirm the deletion of the event. | SHOULD |
-| US005 |  | | |
-| US006 | | | |
-| US007 | | | |
-| US008 | | | |
+| US005 | As an User, I want to have the possibility to delete places **so that** the application remains updated | - When the user wants to delete a place, the system will send a confirmation message to confirm the deletion of the place. |COULD |
+| US006 | **As an User**, I want to have the possibility to delete routes **so that** the application remains updated | - When the user wants to delete a route, the system will send a confirmation message of confirm the deletion of the route. | COULD |
+| US007 | **As an administrator**, I want to have the possibility to delete users **so that** there is control over users who exhibit a bad   behavior | - When the administrator wants to delete a user, the system will send a confirmation message of confirm the deletion of the user. | COULD |
+| US008 | **As a promoter**, I want the ability to change the information of my event in the case occur an unexpected event occurs **so that** the users are update with the information. | - The promoter   will be able only to change the date and time, address and capacity.
+- When an event is updated, it will be reviewed again for approval. | MUST |
 | US009 | | | |
 | US010 | | | |
 | US011 | | | |
