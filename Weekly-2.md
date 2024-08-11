@@ -14,28 +14,28 @@ People who attended:
     [Nothing]
 
 2. **What will you do this week?**
-    [Prueba de concepto del mapa de nuestra aplicación, diagrama de alto nivel y el pitch]
+     i make the Proof of concept map of our application, high-level diagram and the pitch
 
 3. **Is there an obstacle?**
-    [No, no hay ningún obstaculo]
+    No, there is no obstacle
 
 ## Camilo Villa
 1. **What did you do last week?**
     [Nothing]
 
 2. **What will you do this week?**
-    [La prueba de concepto del mapa de nuestra aplicación y preparar el formato de django tanto en mi escritorio personal como git hub]
+    i make the proof of concept map our application and prepare the django format on both my personal desktop and git hub
 
 3. **Is there an obstacle?**
-    [El tiempo que demanda las otras materias]
+    The time required for other subjects
 
 ## Miguel Rendon
 1. **What did you do last week?**
-    [La creación de los elementos de la wiki]
+    i make creating wiki elements
 
 2. **What will you do this week?**
-    [Prueba de concepto y reorganizar los elementos de la wiki en el formato correcto]
+     i make the proof of concept and rearrange wiki elements into the correct format
 
 3. **Is there an obstacle?**
-    [Limite de tiempo, por asuntos personales]
+    Time limit, due to personal matters
 
