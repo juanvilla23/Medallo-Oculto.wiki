@@ -1,7 +1,1 @@
-**Medallo Oculto** is a product for a tourist and a promoter who has to [need | opportunity | problem].
-It is called [product name]
-and is a [web application | mobile application | desktop
-application]
-that [benefit | reason for purchase].
-Unlike [main competitor | alternative]
-our [product | service] [competitive differential]
+![image](https://github.com/user-attachments/assets/eb4a8964-dadc-43f8-8ce1-d6415f0347ea)
