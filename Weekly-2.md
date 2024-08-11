@@ -11,7 +11,7 @@ People who attended:
 
 ## Julian Valencia
 1. **What did you do last week?**
-    [Nothing]
+    Nothing
 
 2. **What will you do this week?**
      i make the Proof of concept map of our application, high-level diagram and the pitch
@@ -21,7 +21,7 @@ People who attended:
 
 ## Camilo Villa
 1. **What did you do last week?**
-    [Nothing]
+    Nothing
 
 2. **What will you do this week?**
     i make the proof of concept map our application and prepare the django format on both my personal desktop and git hub
