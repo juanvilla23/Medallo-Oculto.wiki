@@ -1,6 +1,4 @@
-Is a [product | service]
-for [client | user]
-who has to [need | opportunity | problem].
+**Medallo Oculto** is a product for a tourist and a promoter who has to [need | opportunity | problem].
 It is called [product name]
 and is a [web application | mobile application | desktop
 application]
