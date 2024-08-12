@@ -23,7 +23,7 @@
 - [Visioning](https://github.com/juanvilla23/Medallo-Oculto/wiki/Visioning)
 - [High Level Diagram](https://github.com/juanvilla23/Medallo-Oculto/wiki/High-Level-Diagram)
 - [PITCHS](https://github.com/juanvilla23/Medallo-Oculto/wiki/PITCHS)
-- [Requeriments](https://github.com/juanvilla23/Medallo-Oculto/wiki/Users-Stories)
+- [Requeriments](https://github.com/juanvilla23/Medallo-Oculto/wiki/Requirements)
 
 ## Templates
 
