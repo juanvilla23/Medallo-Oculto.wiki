@@ -31,13 +31,13 @@ People who attended:
 
 ## Miguel Rendon
 1. **What did you do last week?**
-    [yo realice los mockaps de la aplicación y organice los requerimiento funcionales en el formato adecuado  ]
+    [yo realice los mockaps de la aplicación y organice los requerimiento funcionales en el formato adecuado]
 
 2. **What will you do this week?**
-    [haré el requisito funcional d]
+    []
 
 3. **Is there an obstacle?**
-    []
+    [El principal obstáculo fue que tuve menos tiempo debido a una prueba practica que tenía por el trabajo]
 
 ## Other Notes & Information
 N/A
