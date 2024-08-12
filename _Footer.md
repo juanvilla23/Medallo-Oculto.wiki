@@ -1,1 +1,7 @@
-This project is maintained by [Julian Valencia](https://github.com/your-julian-profile), [Camilo Villa](https://github.com/your-camilo-profile), and [Miguel Rendos](https://github.com/your-miguel-profile).
+<p align="center">
+  <strong>This project is maintained by 
+  <a href="#">Julian Valencia</a>, 
+  <a href="#">Camilo Villa</a>, and 
+  <a href="#">Miguel Rendos</a>.
+  </strong>
+</p>
