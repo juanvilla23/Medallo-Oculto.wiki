@@ -1,5 +1,7 @@
 # Moscow
 ## Full requirements list
+In the following link are weightings of each functional requirement
+link:
 
 
 
