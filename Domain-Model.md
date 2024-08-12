@@ -1,2 +1,1 @@
-## Diagram
-![Not found](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Domain-Model.png?raw=true)
+![image](https://github.com/user-attachments/assets/9b7716e9-11fc-4fb4-93c9-8c50833d5f06)
