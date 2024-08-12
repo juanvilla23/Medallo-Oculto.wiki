@@ -11,13 +11,13 @@ People who attended:
 
 ## Julian Valencia
 1. **What did you do last week?**
-    [answer here]
+    [yo hice la prueba de concepto del mapa, high level diagram and i find una herramienta para implementar  mejorar la aplicación]
 
 2. **What will you do this week?**
-    [answer here]
+    [haré el front y mejoras de la visualización de la prueba de concepto]
 
 3. **Is there an obstacle?**
-    [answer here]
+    [No tener tareas específicos asignadas y además la reunión con el equipo sigue siendo un inconveniente]
 
 ## Camilo Villa
 1. **What did you do last week?**
@@ -31,13 +31,13 @@ People who attended:
 
 ## Miguel Rendon
 1. **What did you do last week?**
-    [answer here]
+    [yo realice los mockaps de la aplicación y organice los requerimiento funcionales en el formato adecuado  ]
 
 2. **What will you do this week?**
-    [answer here]
+    [haré el requisito funcional d]
 
 3. **Is there an obstacle?**
-    [answer here]
+    []
 
 ## Other Notes & Information
 N/A
