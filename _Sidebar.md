@@ -1,6 +1,6 @@
 ## Deliverables
 
-- [**Deliverable 1:** Project definition](#)
+- [**Deliverable 1:** Project definition](https://github.com/juanvilla23/Medallo-Oculto/wiki/Deliverable-1)
 - [**Deliverable 2:** Solution design and Preview](#)
 - [**Deliverable 3:** MVP](#)
 - [**Deliverable 4:** MVP + Documentation](#)
