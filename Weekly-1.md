@@ -1,6 +1,6 @@
 # Meeting Minutes
 ## Meeting Information
-**Meeting Date/Time: 14 minutes**   
+**Meeting Time:** 14 minutes   
 
 ## Attendees
 People who attended:
