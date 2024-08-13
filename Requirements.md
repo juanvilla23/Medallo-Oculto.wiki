@@ -46,14 +46,14 @@ https://eafit-my.sharepoint.com/:x:/r/personal/jcvillac_eafit_edu_co/_layouts/15
 ### Urgency
 
 **Urgency** refers to the temporal priority of the requirement. Evaluate how soon the requirement should be implemented. High urgency implies that the requirement must be addressed immediately. Low urgency means that the requirement can be postponed without significant consequences.
-Minimum value: 1
-Maximum value: 10
+- Minimum value: 1
+- Maximum value: 10
 
 ### Business Value
 
 **Business Value** evaluates the impact that meeting the requirement will have on the business. A high business value indicates that the requirement will contribute significantly to the company's objectives, in this case to weight each functional requirement of our application for this criterion we only take into account customer satisfaction or obtaining a competitive advantage.
-Minimum value: 1
-Maximum value: 25
+- Minimum value: 1
+- Maximum value: 25
 
 
 ### Why We Chose These Criteria?
