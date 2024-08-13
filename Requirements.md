@@ -29,4 +29,40 @@ https://eafit-my.sharepoint.com/:x:/r/personal/jcvillac_eafit_edu_co/_layouts/15
 | RF019 Place Search Tab | **As a user**, I want the ability to search for places, routes, and events using a search bar **so that** tourists can easily find specific references or create custom routes. This functionality will enhance the user experience by providing comprehensive and flexible search options. | The search bar must allow searching for places, routes, and events, providing relevant and accurate results. **2.** The search bar must be visible and accessible on the main application interface, with results presented clearly and organized. Users must be able to select multiple places and events to create a customized route, with automatic suggestions based on user selections.  The search bar must be easy to use, with autocomplete and spell correction, and with fast response times for a seamless experience. | SHOULD |
 | RF020 Filter Place | **As a tourist**, I would like to be able to filter places on a map **so that** I can view in detail the locations that interest me the most by category.| The system will allow the user to filter places on the map by different categories (culture,dance,sport,nature). The filtered results will be visually represented on the map, highlighting only the selected categories.The user can select one or multiple categories at a time to narrow down the locations displayed. The map will update in real-time as the user selects or deselects categorie | SHOULD |
 
+# Explaining the prioritization technique:
+### MoSCoW Prioritization
+
+The **MoSCoW** method is a popular technique used to prioritize requirements in a project by categorizing them into four different levels of importance:
+
+1. **Must Have (M):**  
+   These are the requirements that are absolutely essential for the project. Without them, the project will not be considered successful or functional. They represent the minimum usable subset of the requirements and are critical to the system’s operation.
+
+2. **Should Have (S):**  
+   These are important requirements, but they are not critical. The project can still be delivered without them, but their absence might create issues, reduce the efficiency, or make the system less optimal. These should be included if possible, within the available resources.
+
+3. **Could Have (C):**  
+   These are desirable but not necessary. They represent "nice-to-have" features that can be included if time and resources permit. They often provide added value or enhanced user experience, but their omission does not affect the overall functionality.
+
+4. **Won’t Have (W):**  
+   These are the least critical requirements that will not be implemented in the current project or release. They might be deferred to a future phase or release. This category helps to clarify what is explicitly out of scope, preventing scope creep.
+
+### Urgency
+
+**Urgency** refers to the time sensitivity of the requirement. It assesses how soon the requirement needs to be implemented. High urgency implies that the requirement must be addressed immediately, often due to deadlines, legal requirements, or to prevent potential risks. Low urgency means that the requirement can be postponed without significant consequences.
+
+### Business Value
+
+**Business Value** assesses the impact that fulfilling the requirement will have on the business. High business value indicates that the requirement will significantly contribute to the business's goals, such as increasing revenue, reducing costs, improving customer satisfaction, or gaining a competitive advantage. Low business value means the requirement has a lesser impact on achieving strategic objectives.
+
+### ¿Why We Chose These Criteria?
+
+- **MoSCoW** provides a structured way to classify requirements based on their necessity. This helps ensure that critical needs are met first, without overwhelming the team with less important tasks.
+
+- **Urgency** allows the team to focus on the most time-sensitive requirements, ensuring that deadlines are met and that no critical elements are delayed.
+
+- **Business Value** ensures that the team's efforts are aligned with the strategic goals of the organization, prioritizing work that will provide the most benefit to the business.
+
+By combining these criteria, we can ensure that we are focusing on delivering the most critical, time-sensitive, and impactful features first, which helps in managing resources efficiently and aligning the project outcomes with business objectives.
+
+
 
