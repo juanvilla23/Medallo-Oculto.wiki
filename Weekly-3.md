@@ -1,43 +1,61 @@
-# Meeting Minutes
-## Meeting Information
-**Meeting Date/Time:** meeting_date    
+# Weekly 3
 
-## Attendees
-People who attended:
-- Juan Camilo Villa 
+## Meeting Minutes
+
+---
+
+### Meeting Information
+
+**Meeting Date/Time:** meeting_date
+
+---
+
+### Attendees
+
+**People who attended:**
+- Juan Camilo Villa
 - Julián Valencia
 - Miguel Rendon
 
+---
 
-## Julian Valencia
-1. **What did you do last week?**
-    [yo hice la prueba de concepto del mapa, high level diagram and i find una herramienta para implementar  mejorar la aplicación]
+### Julián Valencia
 
-2. **What will you do this week?**
-    [haré el front y mejoras de la visualización de la prueba de concepto]
+1. **What did you do last week?**  
+   I completed the proof of concept for the map, created the high-level diagram, and found a tool to help improve the application.
 
-3. **Is there an obstacle?**
-    [No tener tareas específicos asignadas y además la reunión con el equipo sigue siendo un inconveniente]
+2. **What will you do this week?**  
+   I will work on the frontend and improve the visualization of the proof of concept.
 
-## Camilo Villa
-1. **What did you do last week?**
-    [yo hice otro prototipo de la prueba de concepto y además organice la documentación del proyecto para la primera entrega y el pitch]
+3. **Is there an obstacle?**  
+   Not having specific tasks assigned and the meeting with the team remains an inconvenience.
 
-2. **What will you do this week?**
-    [Haré la modelación de la base de datos, una investigación de como se utilizan algunas Apis y librerías para implementarlas en nuestro proyecto y consultar como se convierte de dirección a latitud y longitud]
+---
 
-3. **Is there an obstacle?**
-    [EL Obstáculo sigue siendo el tiempo que demanda las otras materias]
+### Camilo Villa
 
-## Miguel Rendon
-1. **What did you do last week?**
-    [yo realice los Mockus de la aplicación y organice los requerimiento funcionales en el formato adecuado]
+1. **What did you do last week?**  
+   I made another prototype of the proof of concept and also organized the project documentation for the first submission and pitch.
 
-2. **What will you do this week?**
-    []
+2. **What will you do this week?**  
+   I will work on modeling the database, researching how to use some APIs and libraries to implement them in our project, and figuring out how to convert directions to latitude and longitude.
 
-3. **Is there an obstacle?**
-    [El principal obstáculo fue que tuve menos tiempo debido a una prueba practica que tenía por el trabajo]
+3. **Is there an obstacle?**  
+   The obstacle is still the time demanded by other subjects.
 
-## Other Notes & Information
-N/A
+---
+
+### Miguel Rendon
+
+1. **What did you do last week?**  
+   I created the mockups for the application and organized the functional requirements in the appropriate format.
+
+2. **What will you do this week?**  
+   *To be determined*
+
+3. **Is there an obstacle?**  
+   The main obstacle I faced was having less time due to a practice test I had for another subject.
+
+---
+
+### Other Notes/Information
