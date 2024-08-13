@@ -56,6 +56,4 @@
 3. **Is there an obstacle?**  
    The main obstacle I faced was having less time due to a practice test I had for another subject.
 
----
 
-### Other Notes/Information
