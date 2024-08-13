@@ -20,10 +20,7 @@ Is a product for **tourists** and **event promoters** in Medellín who have to *
 ---
 
 ## Full requirements list
-In the following link are weightings of each functional requirement
-link: 
-https://eafit-my.sharepoint.com/:x:/r/personal/jcvillac_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BA8009C02-49A8-48BE-8DFD-B7230F7CCFAF%7D&file=PlantillaRequisitos.xlsx&action=default&mobileredirect=true&wdOrigin=OFFICE-OFFICE-METAOS.FILEBROWSER.FILES-FOLDER
-
+In the following link are weightings of each functional requirement: [LINK](https://eafit-my.sharepoint.com/:x:/r/personal/jcvillac_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BA8009C02-49A8-48BE-8DFD-B7230F7CCFAF%7D&file=PlantillaRequisitos.xlsx&action=default&mobileredirect=true&wdOrigin=OFFICE-OFFICE-METAOS.FILEBROWSER.FILES-FOLDER)
 
 
 | Code | Requirement | Acceptance Criteria | Weight |
