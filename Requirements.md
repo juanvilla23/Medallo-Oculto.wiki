@@ -48,11 +48,11 @@ The **MoSCoW** method is a popular technique used to prioritize requirements in 
 
 ### Urgency
 
-**Urgency** refers to the time sensitivity of the requirement. It assesses how soon the requirement needs to be implemented. High urgency implies that the requirement must be addressed immediately, often due to deadlines, legal requirements, or to prevent potential risks. Low urgency means that the requirement can be postponed without significant consequences.
+**Urgency** refers to the temporal priority of the requirement. Evaluate how soon the requirement should be implemented. High urgency implies that the requirement must be addressed immediately. Low urgency means that the requirement can be postponed without significant consequences.
 
 ### Business Value
 
-**Business Value** assesses the impact that fulfilling the requirement will have on the business. High business value indicates that the requirement will significantly contribute to the business's goals, such as increasing revenue, reducing costs, improving customer satisfaction, or gaining a competitive advantage. Low business value means the requirement has a lesser impact on achieving strategic objectives.
+**Business Value** evaluates the impact that meeting the requirement will have on the business. A high business value indicates that the requirement will contribute significantly to the company's objectives, in this case to weight each functional requirement of our application for this criterion we only take into account customer satisfaction or obtaining a competitive advantage.
 
 ### Why We Chose These Criteria?
 
