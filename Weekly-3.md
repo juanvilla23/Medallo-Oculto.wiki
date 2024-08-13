@@ -51,7 +51,7 @@
    I created the mockups for the application and organized the functional requirements in the appropriate format.
 
 2. **What will you do this week?**  
-   *To be determined*
+   I am going to Consult Leaflet Documentation and Consult how to implement OSRM
 
 3. **Is there an obstacle?**  
    The main obstacle I faced was having less time due to a practice test I had for another subject.
