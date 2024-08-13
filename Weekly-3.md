@@ -6,7 +6,7 @@
 
 ### Meeting Information
 
-**Meeting Date/Time:** meeting_date
+**Meeting Time:** 90 minutes  
 
 ---
 
