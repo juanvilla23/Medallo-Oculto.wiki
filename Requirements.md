@@ -54,7 +54,7 @@ The **MoSCoW** method is a popular technique used to prioritize requirements in 
 
 **Business Value** assesses the impact that fulfilling the requirement will have on the business. High business value indicates that the requirement will significantly contribute to the business's goals, such as increasing revenue, reducing costs, improving customer satisfaction, or gaining a competitive advantage. Low business value means the requirement has a lesser impact on achieving strategic objectives.
 
-### ¿Why We Chose These Criteria?
+### Why We Chose These Criteria?
 
 - **MoSCoW** provides a structured way to classify requirements based on their necessity. This helps ensure that critical needs are met first, without overwhelming the team with less important tasks.
 
