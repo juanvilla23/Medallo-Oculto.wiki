@@ -32,19 +32,16 @@ https://eafit-my.sharepoint.com/:x:/r/personal/jcvillac_eafit_edu_co/_layouts/15
 # Explaining the prioritization technique:
 ### MoSCoW Prioritization
 
-The **MoSCoW** method is a popular technique used to prioritize requirements in a project by categorizing them into four different levels of importance:
-
 1. **Must Have (M):**  
-   These are the requirements that are absolutely essential for the project. Without them, the project will not be considered successful or functional. They represent the minimum usable subset of the requirements and are critical to the system’s operation.
-
+   These are the requirements that are absolutely essential for the project. 
 2. **Should Have (S):**  
-   These are important requirements, but they are not critical. The project can still be delivered without them, but their absence might create issues, reduce the efficiency, or make the system less optimal. These should be included if possible, within the available resources.
+   These are important requirements, but they are not critical. The project can still be delivered without them, but their absence might create issues, reduce the efficiency, or make the system less optimal. 
 
 3. **Could Have (C):**  
-   These are desirable but not necessary. They represent "nice-to-have" features that can be included if time and resources permit. They often provide added value or enhanced user experience, but their omission does not affect the overall functionality.
+   These are desirable but not necessary. These requirements could make the application more complete and give it a plus, but they are not totally necessary in our application
 
 4. **Won’t Have (W):**  
-   These are the least critical requirements that will not be implemented in the current project or release. They might be deferred to a future phase or release. This category helps to clarify what is explicitly out of scope, preventing scope creep.
+   These are the least critical requirements that will not be implemented in the current project or release. 
 
 ### Urgency
 
@@ -56,11 +53,11 @@ The **MoSCoW** method is a popular technique used to prioritize requirements in 
 
 ### Why We Chose These Criteria?
 
-- **MoSCoW** provides a structured way to classify requirements based on their necessity. This helps ensure that critical needs are met first, without overwhelming the team with less important tasks.
+- **MoSCoW**: We choose this type of weighting because it gives us an idea of ​​the order in which our requirements should be, separating the requirements that are completely necessary from those that are not essential..
 
 - **Urgency** allows the team to focus on the most time-sensitive requirements, ensuring that deadlines are met and that no critical elements are delayed.
 
-- **Business Value** ensures that the team's efforts are aligned with the strategic goals of the organization, prioritizing work that will provide the most benefit to the business.
+- **Business Value** We chose this weighting method because it allows us to put ourselves from the user's perspective, and prioritize what they need first, since addressing the user's needs means giving greater value to our business..
 
 
 
