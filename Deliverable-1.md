@@ -3,6 +3,45 @@ In the city of Medellín tourism has grown exponentially in recent years; the in
 
 # Purpose:
 The purpose of Medallo Oculto is to provide tourists visiting Medellín with organized, reliable, and dynamically presented information about the city's tourist attractions, while also highlighting those lesser-known places. In this way, we will help tourists discover and enjoy the diverse cultural and recreational offerings of the city, facilitating tourism in Medellín not only for foreigners but also for locals. Additionally, everyone will have the opportunity to contribute to the construction of a map of places waiting to be discovere.
+## Objective
+The objective of Medallo Oculto is to facilitate tourism in Medellín, both for foreigners and locals, by providing a digital platform that organizes and presents reliable and detailed information about the city's tourist attractions. Additionally, Medallo Oculto aims to promote and give visibility to those lesser-known spots, creating a richer and more diverse experience for visitors.
+## Scope
+
+### 1. Target Audience:
+
+- **Foreign Tourists:** People visiting Medellín for the first time, looking to explore both popular tourist sites and lesser-known spots.
+- **Local Tourists:** Residents of Medellín and surrounding areas who are interested in discovering new places in their own city, from historical sites to hidden gems.
+- **Event Promoters:** Organizers of cultural, recreational, and tourist events who want to showcase their activities to a broad and diverse audience.
+
+### 2. Platform Functionalities:
+
+- **Interactive Map:**
+  - Develop an interactive map that allows the visualization of points of interest with filtering options by categories and distance.
+
+- **Rating and Comment System:**
+  - Implement a system that allows users to rate and comment on places and routes, providing useful feedback to other users.
+
+- **Publishing New Places:**
+  - Provide a mechanism for users to add new places to the map, including descriptions, photos, and other relevant details.
+
+- **Route Creation and Tracking:**
+  - Develop functionality for users to create and share personalized routes, allowing others to follow and rate them.
+
+- **Event Calendar:**
+  - Include a dedicated section for event promotion, where organizers can post activities, and users can search for events by date and type.
+- **Data Analytics for Event Promoters:**
+   - Provide event promoters with a data analytics tool that allows them to obtain detailed information about user interaction with their events. This will 
+   include data on who plans to attend, the ratings received, and participant comments, helping them better understand the impact and reception of their 
+   events.
+## 3. Technical Development:
+
+- **Frontend:** Development of a user-friendly and responsive web interface using modern technologies such as HTML, CSS, and JavaScript.
+- **Backend:** Implementation of a robust backend using technologies like Django, handling application logic, database management, and integration with external APIs for mapping and routing services.
+- **Database:** Configuration of a scalable database to store information about users, places, routes, and events. Consider using PostgreSQL.
+- **External APIs:** Integration with services such as  OpenStreetMap, or OSRM to provide mapping, routing, and geolocation functionalities.
+
+
+
 
 # Domain model
 We define the domain of the problem as:
