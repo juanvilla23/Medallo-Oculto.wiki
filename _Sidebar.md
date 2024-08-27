@@ -12,6 +12,7 @@
     - [Weekly 1: 2024‐07-23](https://github.com/juanvilla23/Medallo-Oculto/wiki/Weekly-1)
     - [Weekly 2: 2024‐08-06](https://github.com/juanvilla23/Medallo-Oculto/wiki/Weekly-2)
     - [Weekly 3: 2024‐08-12](https://github.com/juanvilla23/Medallo-Oculto/wiki/Weekly-3)
+    - [Weekly 4: 2024‐13-12]()
 - **Retrospective**
     - [Retrospective 1](https://github.com/juanvilla23/Medallo-Oculto/wiki/Retrospective-1)
     - [Retrospective 2](#)
