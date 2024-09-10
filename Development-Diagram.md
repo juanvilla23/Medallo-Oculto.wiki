@@ -1,0 +1,1 @@
+![image](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Diagrama_despliegue.jpg)
