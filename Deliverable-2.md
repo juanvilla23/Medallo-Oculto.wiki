@@ -62,11 +62,8 @@ A **PostgreSQL** database, hosted in a **Docker** container, is used to store in
 The routing system is based on integration with **OSRM (Open Source Routing Machine)**, providing advanced routing functionality for both vehicles and pedestrians. Additionally, **OpenStreetMap** data is used for geolocation.
 
 ## 3. Key Functionalities
-- **Interactive Map:** Users can visualize points of interest, filter by category, and create personalized routes.
-- **Rating and Comment System:** Users can rate and comment on places and routes.
+- **Interactive Map:** Users can visualize points of interest, and create personalized routes.
 - **Publishing New Places:** Users can add new places with descriptions and photos.
-- **Event Calendar:** Event promoters can publish events, and users can search for local activities.
-- **Event Analytics:** Event promoters can access detailed analytics of user interactions with their events.
 
 ## 4. External Dependencies
 - **Leaflet.js** for map visualization.
