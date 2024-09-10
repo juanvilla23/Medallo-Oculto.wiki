@@ -1,6 +1,6 @@
 # Meeting Minutes
 ## Meeting Information
-**Meeting Date/Time:** meeting_date    
+** Time:** 20 minutes  
 
 ## Attendees
 People who attended:
