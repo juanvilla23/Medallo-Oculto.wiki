@@ -28,6 +28,8 @@
 - [PITCHS](https://github.com/juanvilla23/Medallo-Oculto/wiki/PITCHS)
 - [Requeriments](https://github.com/juanvilla23/Medallo-Oculto/wiki/Requirements)
 - [Components Diagram](https://github.com/juanvilla23/Medallo-Oculto/wiki/_new)
+- [Development Diagram](https://github.com/juanvilla23/Medallo-Oculto/wiki/Development-Diagram)
+
 
 ## Templates
 
