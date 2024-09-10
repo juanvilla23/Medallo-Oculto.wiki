@@ -1,6 +1,6 @@
 # Meeting Minutes
 ## Meeting Information
-**Meeting Date/Time:** meeting_date    
+  
 
 ## Attendees
 People who attended:
