@@ -27,6 +27,7 @@
 - [High Level Diagram](https://github.com/juanvilla23/Medallo-Oculto/wiki/High-Level-Diagram)
 - [PITCHS](https://github.com/juanvilla23/Medallo-Oculto/wiki/PITCHS)
 - [Requeriments](https://github.com/juanvilla23/Medallo-Oculto/wiki/Requirements)
+- [Components Diagram](https://github.com/juanvilla23/Medallo-Oculto/wiki/_new)
 
 ## Templates
 
