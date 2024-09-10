@@ -24,7 +24,7 @@ We use a **Postgres** database running in a Docker container, as it provides a r
 
 ---
 
-# Deeper Detailed Technical Description of the Medallo Oculto Project
+# Deeper Detailed Technical Description of Medallo Oculto Project
 
 ## 1. Project Structure
 The structure of the Medallo Oculto project is organized into several folders and files that support both the backend and frontend. Below is a description of the main technical structure of the project:
