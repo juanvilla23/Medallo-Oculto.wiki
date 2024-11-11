@@ -1,6 +1,6 @@
 # Meeting Minutes
 ## Meeting Information
-**Meeting Date/Time:** `meeting_date`
+**Meeting Time:** 25 minutes
 
 ## Attendees
 - Juan Camilo Villa 
