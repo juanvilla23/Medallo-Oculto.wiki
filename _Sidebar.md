@@ -3,7 +3,7 @@
 - [**Deliverable 1:** Project definition](https://github.com/juanvilla23/Medallo-Oculto/wiki/Deliverable-1)
 - [**Deliverable 2:** Solution design and Preview](https://github.com/juanvilla23/Medallo-Oculto/wiki/Deliverable-2)
 - [**Deliverable 3:** First Version](https://github.com/juanvilla23/Medallo-Oculto/wiki/Deliverable-3:-First-Version)
-- [**Deliverable 4:** MVP + Documentation](https://github.com/juanvilla23/Medallo-Oculto/wiki/Deliverable-4:-MVP---Documentacion)
+- [**Deliverable 4:** MVP Documentation](https://github.com/juanvilla23/Medallo-Oculto/wiki/Deliverable-4:-MVP---Documentacion)
 
 ## Reports
 
