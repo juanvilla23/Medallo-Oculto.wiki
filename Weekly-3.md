@@ -1,5 +1,3 @@
-# Weekly 3
-
 ## Meeting Minutes
 
 ---
