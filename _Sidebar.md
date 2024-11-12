@@ -29,8 +29,8 @@
 - **Retrospective**
     - [Retrospective 1](https://github.com/juanvilla23/Medallo-Oculto/wiki/Retrospective-1)
     - [Retrospective 2](https://github.com/juanvilla23/Medallo-Oculto/wiki/Restrospective-2)
-    - [Retrospective 3](https://github.com/juanvilla23/Medallo-Oculto/wiki/Restrospective-3)
-    - [Retrospective 4](https://github.com/juanvilla23/Medallo-Oculto/wiki/Restrospective-4)
+    - [Retrospective 3](https://github.com/juanvilla23/Medallo-Oculto/wiki/Retrospective-3)
+    - [Retrospective 4](https://github.com/juanvilla23/Medallo-Oculto/wiki/Retrospective-4)
 
 ## Activities
 
