@@ -148,7 +148,31 @@ Esta estructura modular y bien organizada garantiza que **Medallo Oculto** sea u
 Guía de flujo para el usuario final en la aplicación, describiendo las distintas partes y cómo navegar a través de ellas.
 
 1. **Pagina Principal**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Vista%20Inicial.jpg) 
-   con los botones azules que se encuentran en la parte superior accederemos al resto de las funcionabilidades
-2. **Pantalla Principal**: Qué información o acciones encuentra el usuario aquí.
-3. **Navegación entre funcionalidades**: Cómo acceder a las diferentes secciones o páginas del proyecto.
-4. **Ejemplo de flujo de usuario**: Un ejemplo paso a paso de cómo un usuario típico interactuaría con la aplicación para lograr un objetivo específico.
+   
+Con los botones que se encuentran en la parte superior accederemos al resto de las funcionabilidades, por ejemplo, para dar un recorrido completo, supongamos que damos click en el botón "Mi Perfil", entonces, tendríamos la siguiente vista:
+
+2. **Mi Perfil**: ![](#)
+
+Aqui encontraremos Informacion básica del usuario y podremos ver una barra de navegación lateral que nos permitirá desplazarnos a unas cuantas nuevas vistas, para continuar con el recorrido supongamos que damos click a "Lugares de Interés"
+
+3. **Lugares de Interés**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/CRUD_InteretPlaces.jpg)
+
+Alli podriamos ver los nombres, descripciones y direcciones de todos los lugares creados de un modo comodo, ademas de tener acceso a poder "ver", "Crear", "Editar" y "Eliminar" cada uno de estos, al eliminar el objeto este desaparece del listado, pero al editar o crear tendriamos esta vista:
+
+4. **Crear/Editar Lugar de interés**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_InteretPlaces.jpg)
+
+De manera similar encontraremos Eventos 
+
+5. **Crear/Editar Eventos**: ![](#)
+
+Sin embargo para la correcta creacion de una ruta requerimos de tres vistas conectadas
+
+6.**Crear Ruta**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Create_route.jpg)
+
+para luego añadirle los lugares a la ruta
+
+7. **Añadir Rutas**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/places_selection_createroute.jpg)
+
+y en caso de necesitarlo, editarlos
+
+8. **Editar Rutas**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_route.jpg)
