@@ -176,3 +176,10 @@ para luego añadirle los lugares a la ruta
 y en caso de necesitarlo, editarlos
 
 8. **Editar Rutas**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_route.jpg)
+
+
+### Vistas adicionales
+
+1. **Vista de Log In**: ![](#)
+1. **Vista de Sign In**: ![](#)
+
