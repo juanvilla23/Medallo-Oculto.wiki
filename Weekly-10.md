@@ -28,10 +28,10 @@
 
 ### Miguel Rendon
 - **What did you do last week?**  
-  Completed the functional requirements to create events and tourist routes.
+  implemented the functional requirements to update events and update places.
 
 - **What will you do this week?**  
-  Integrate the functionalities to create events and tourist routes, and implement the functional requirements to update events and update places.
+  Integrate the developed functionalities.
 
 - **Is there an obstacle?**  
   Time constraints from other courses.
