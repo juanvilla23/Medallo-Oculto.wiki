@@ -178,9 +178,11 @@ Flow guide for the end user in the application, describing the different parts a
 
 1. **Home Page**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Vista%20Inicial.jpg) 
 
-   With the buttons at the top, we can access the rest of the functionalities. For example, to take a complete tour, let’s assume we click on the "My Profile" button; then, we would have the following view:
+   With the buttons at the top, we can access the rest of the functionalities. For example, to take a complete tour, let’s assume we click on the "My Profile" button; then, we would have the following views:
 
-2. **My Profile**: ![](#)
+2. **My Profile (Promotor view)**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Profile_Promotor.jpg)
+
+   **My Profile (Turist view)**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Profile_Turist.jpg)
 
    Here we find the user’s basic information, along with a sidebar navigation menu that allows us to access a few new views. To continue the tour, let's suppose we click on "Places of Interest."
 
