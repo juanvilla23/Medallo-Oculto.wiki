@@ -94,6 +94,7 @@ In the `resources/data` directory, you can find two subdirectories where you nee
 
 Explanation of the main folder and file structure.
 
+```
 MEDALLO-OCULTO  
 ├── resources  
 ├── src  
@@ -116,6 +117,7 @@ MEDALLO-OCULTO
 ├── .gitignore  
 ├── compose.yaml  
 └── README.md  
+```
 
 The Medallo Oculto project is organized in a clear and modular structure that facilitates the development, maintenance, and deployment of the application. Below is a description of the main folders and files that make up this project.
 
