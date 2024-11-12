@@ -1,6 +1,6 @@
 
 ## Meeting Information
-**Meeting Time:** 22 minutes
+**Meeting Time:** 12 minutes
 
 ## Attendees
 - Juan Camilo Villa 
