@@ -1,52 +1,54 @@
-## 1. Introduccion General del Proyecto
-### Descubre el Lado Secreto de Medellín con "Medallo Oculto"
+## 1. General Project Introduction
 
-¿Estás cansado de enterarte por casualidad de los mejores parches culturales y *underground* de Medellín? Con **Medallo Oculto**, ya no tienes que depender de los *reels* de tus amigos para saber qué está pasando en la ciudad. Esta nueva plataforma es tu acceso directo a los eventos y lugares más auténticos de la escena cultural de Medellín.
+### Discover the Hidden Side of Medellín with "Medallo Oculto"
 
-Explora rincones desconocidos, apoya a pequeños negocios locales y conecta con comunidades artísticas que están transformando la ciudad. Desde galerías alternativas hasta ferias de arte urbano, rutas gastronómicas escondidas y fiestas *underground*, **Medallo Oculto** te asegura que nunca te quedarás sin plan. Todo lo que necesitas para descubrir lo que no ves en las guías turísticas está aquí, ¡al alcance de tu mano!
+Tired of finding out about the best cultural and *underground* spots in Medellín by chance? With **Medallo Oculto**, you no longer have to rely on your friends’ *reels* to know what’s happening in the city. This new platform is your direct access to the most authentic events and places in Medellín's cultural scene.
 
-Es decir, **Medallo Oculto** es una plataforma web desarrollada con el objetivo de centralizar la información sobre los eventos y lugares más representativos de la escena cultural y *underground* de Medellín, ofreciendo una experiencia accesible y organizada para los usuarios.
+Explore hidden corners, support small local businesses, and connect with artistic communities that are transforming the city. From alternative galleries to urban art fairs, hidden food routes, and *underground* parties, **Medallo Oculto** ensures you’ll never miss out. Everything you need to discover beyond the tourist guides is right here at your fingertips!
 
-## 2. Instrucciones de Uso
+In other words, **Medallo Oculto** is a web platform developed with the aim of centralizing information about the most representative events and places in Medellín's cultural and *underground* scene, offering an accessible and organized experience for users.
 
-### 2.1 Requisitos Previos
+## 2. Usage Instructions
 
-#### Software requerido
+### 2.1 Prerequisites
 
-- **Django**: El marco principal para el desarrollo web de "Medallo Oculto". Django, con su arquitectura de alto nivel, permite construir un sistema robusto y escalable, integrando tanto la lógica de negocio como las funcionalidades avanzadas necesarias para manejar usuarios, eventos y lugares en tiempo real. Su sistema ORM (Object-Relational Mapping) facilita la interacción con la base de datos PostgreSQL, asegurando la integridad y rapidez de los datos.
+#### Required Software
 
-- **Leaflet y OpenStreetMap (OSM)**: La integración de Leaflet junto con los datos de OpenStreetMap (OSM) fue clave para ofrecer una experiencia interactiva de mapas en "Medallo Oculto". Estas herramientas permiten a los usuarios localizar con precisión eventos y lugares culturales en Medellín. OSM proporciona un mapa detallado y accesible de la ciudad, mientras que Leaflet facilita la implementación de funciones interactivas y personalizables dentro del mapa.
+- **Django**: The main framework for web development in "Medallo Oculto." Django, with its high-level architecture, allows for building a robust and scalable system, integrating both business logic and the advanced functionalities necessary to manage users, events, and places in real-time. Its ORM (Object-Relational Mapping) system facilitates interaction with the PostgreSQL database, ensuring data integrity and speed.
 
-- **Cloudinary**: Para la gestión de imágenes, se utiliza Cloudinary, que permite almacenar y optimizar las fotografías de eventos, lugares y comercios locales de forma eficiente. Con Cloudinary, las imágenes se cargan de manera rápida y se adaptan al dispositivo del usuario, mejorando el rendimiento de la plataforma y ofreciendo una experiencia visual de alta calidad.
+- **Leaflet and OpenStreetMap (OSM)**: Integrating Leaflet with OpenStreetMap (OSM) data was essential for offering an interactive map experience in "Medallo Oculto." These tools allow users to precisely locate events and cultural sites in Medellín. OSM provides a detailed, accessible map of the city, while Leaflet facilitates the implementation of interactive and customizable features within the map.
 
-- **PostgreSQL**: La base de datos principal de "Medallo Oculto" es PostgreSQL, que asegura un almacenamiento seguro y rápido de todos los datos relacionados con eventos, usuarios y ubicaciones. PostgreSQL es una base de datos relacional que ofrece una excelente capacidad para manejar grandes volúmenes de datos y consultas complejas, garantizando la escalabilidad de la plataforma.
+- **Cloudinary**: For image management, Cloudinary is used to store and optimize photos of events, places, and local businesses efficiently. With Cloudinary, images load quickly and adapt to the user's device, improving platform performance and offering a high-quality visual experience.
 
-- **Docker**: Docker se implementa para facilitar la creación y despliegue de entornos de desarrollo y producción consistentes. Con Docker, "Medallo Oculto" puede ser desplegado de manera rápida y reproducible, ya que encapsula todos los componentes necesarios dentro de contenedores, simplificando tanto el desarrollo como la implementación en otros entornos.
+- **PostgreSQL**: The main database for "Medallo Oculto" is PostgreSQL, ensuring secure and fast storage of all data related to events, users, and locations. PostgreSQL is a relational database that offers excellent capacity to handle large volumes of data and complex queries, guaranteeing platform scalability.
 
-- **WSL (Windows Subsystem for Linux)**: En el desarrollo del proyecto, WSL permite ejecutar un entorno Linux directamente en máquinas Windows, facilitando el uso de herramientas de desarrollo propias de Linux y simplificando la instalación y gestión de dependencias. Esto asegura una mayor compatibilidad y comodidad en el flujo de trabajo de desarrollo para aquellos trabajando en Windows.
+- **Docker**: Docker is implemented to facilitate the creation and deployment of consistent development and production environments. With Docker, "Medallo Oculto" can be deployed quickly and reproducibly by encapsulating all necessary components within containers, simplifying development and deployment across environments.
+
+- **WSL (Windows Subsystem for Linux)**: In project development, WSL allows running a Linux environment directly on Windows machines, making it easier to use Linux-native development tools and simplifying dependency installation and management. This ensures greater compatibility and convenience in the development workflow for those working on Windows.
 
 ### Docker
 
-Estas instrucciones te ayudarán a configurar y ejecutar el contenedor Docker para este proyecto.
+These instructions will help you configure and run the Docker container for this project.
 
-#### Prerrequisitos
+#### Prerequisites
 
-- **Docker** y **Docker Compose** deben estar instalados en tu máquina. Puedes descargarlos desde [Docker Desktop](https://www.docker.com/products/docker-desktop/) para Windows y Mac, o desde los repositorios de tu sistema en Linux.
+- **Docker** and **Docker Compose** must be installed on your machine. You can download them from [Docker Desktop](https://www.docker.com/products/docker-desktop/) for Windows and Mac, or from your system's repositories on Linux.
 
-### Instrucciones para Ejecutar el Proyecto
-#### - Clonar el Repositorio
+### Instructions to Run the Project
+#### - Clone the Repository
 
-1. **Abre WSL**
+1. **Open WSL**
 
-2. **Navega al Directorio de Trabajo**: Si deseas clonar el repositorio en un directorio específico, usa el comando `cd` para moverte a ese directorio. Ejemplo:
-   cd C:/ruta/del/directorio
+2. **Navigate to the Working Directory**: If you want to clone the repository into a specific directory, use the `cd` command to move to that directory. Example:
+   ```bash
+   cd C:/path/to/directory
 
-3. **Clonar el repositorio**
+3. **Clone the repository**
   git clone https://github.com/juanvilla23/Medallo-Oculto.git
 
 4. Configure the **.env** file. We have a template on how to do this in **.env_template** with the instructions.
 
-5. **Pasos intermedios**:
+5. **Intermediate steps**:
 
 ### Executing SQL Scripts
 
@@ -61,7 +63,6 @@ Once inside the container, you can execute the selected script with the followin
 ```bash
 psql -U [USER] -d [DATABASE_NAME] -f /data/[SQL_SCRIPT]
 ```
-
 
 ### Router Machines Configuration
 
@@ -79,134 +80,135 @@ In the `resources/data` directory, you can find two subdirectories where you nee
 
 8.  you can run the Django application with `python manage.py runserver` 
 
-9. Finally, la aplicación estará disponible en http://localhost:8000.
+9. Finally, the application will be available at http://localhost:8000.
 
-#### Dependencias y cómo instalarlas
+#### Dependencies and How to Install Them
 
-- **Ejemplo de instalación de dependencias**: Para instalar las dependencias necesarias, usa los siguientes comandos:
+- **Example of dependency installation**: To install the necessary dependencies, use the following commands:
   ```bash
   pip install -r requirements.txt
 
-## 3. Explicación de las Partes del Proyecto
-### 3.1 Estructura del Proyecto
-Explicación de la estructura de carpetas y archivos principales.
+## 3. Project Structure Explanation
+
+### 3.1 Project Structure  
+
+Explanation of the main folder and file structure.
 
 MEDALLO-OCULTO  
 ├── resources  
 ├── src  
-│   ├── events  
-│   ├── MedalloOculto  
-│   ├── places  
-│   ├── routes  
-│   ├── static  
-│   ├── tests  
-│   ├── users  
-│   └── views  
+│ ├── events  
+│ ├── MedalloOculto  
+│ ├── places  
+│ ├── routes  
+│ ├── static  
+│ ├── tests  
+│ ├── users  
+│ └── views  
 ├── .dockerignore  
 ├── Dockerfile  
 ├── manage.py  
 ├── requirements.txt  
 ├── venv  
-│   └── (entorno virtual)  
+│ └── (virtual environment)  
 ├── .env  
 ├── .env.template  
 ├── .gitignore  
 ├── compose.yaml  
 └── README.md  
 
-El proyecto **Medallo Oculto** está organizado en una estructura clara y modular que facilita el desarrollo, mantenimiento y despliegue de la aplicación. A continuación, se describen cada una de las carpetas y archivos principales que componen este proyecto.
+The Medallo Oculto project is organized in a clear and modular structure that facilitates the development, maintenance, and deployment of the application. Below is a description of the main folders and files that make up this project.
 
-#### Estructura de Carpetas y Archivos
+#### **Folders and Files Structure**
 
-**Carpeta Principal:** `MEDALLO-OCULTO`
-La carpeta raíz del proyecto contiene los archivos y carpetas necesarias para la configuración, desarrollo y despliegue de **Medallo Oculto**.
+**Main Folder:** `MEDALLO-OCULTO`  
+The root folder of the project contains the files and folders necessary for the configuration, development, and deployment of **Medallo Oculto**.
 
-**Subcarpetas**
+**Subfolders**
 
-- **resources**: Esta carpeta se utiliza para almacenar recursos adicionales que pueden ser necesarios en el desarrollo o documentación del proyecto, como imágenes, archivos de diseño o material de referencia.
+- **resources**: Stores additional resources that may be necessary in the development or documentation of the project, such as images, design files, or reference material.
 
-- **src**: Es el núcleo de la aplicación. Dentro de esta carpeta se encuentran todos los módulos y componentes principales que estructuran la funcionalidad de **Medallo Oculto**.
+- **src**: This is the core of the application. Within this folder are all main modules and components structuring the functionality of **Medallo Oculto**.
 
-  - **events**: Contiene los archivos y lógica relacionados con el manejo de los eventos en la plataforma, incluyendo modelos, vistas y controladores que gestionan la creación, edición y visualización de eventos culturales y *underground* en Medellín.
+  - **events**: Contains files and logic related to managing events on the platform, including models, views, and controllers that handle the creation, editing, and display of cultural and *underground* events in Medellín.
 
-  - **MedalloOculto**: Este directorio contiene la configuración global de la aplicación Django, como las configuraciones principales (`settings.py`), la gestión de URLs (`urls.py`), y otras configuraciones esenciales para el funcionamiento de la plataforma.
+  - **MedalloOculto**: This directory contains Django's global application configuration, such as main settings (`settings.py`), URL management (`urls.py`), and other essential configurations for platform functionality.
 
-  - **places**: Aquí se agrupan los componentes que gestionan los lugares de interés dentro de Medellín. Esta aplicación permite almacenar y mostrar detalles de distintos puntos culturales y *underground* de la ciudad.
+  - **places**: Houses components managing points of interest within Medellín. This application allows for the storage and display of details for various cultural and *underground* spots in the city.
 
-  - **routes**: Encargada de la gestión de rutas dentro de la aplicación. Este módulo incluye la lógica necesaria para calcular, mostrar y optimizar las rutas hacia los eventos y lugares, integrando mapas e información relevante para los usuarios.
+  - **routes**: Manages routes within the application. This module includes the logic necessary for calculating, displaying, and optimizing routes to events and places, integrating maps and relevant information for users.
 
-  - **static**: En esta carpeta se alojan los archivos estáticos, como hojas de estilo (CSS), archivos JavaScript y cualquier otro recurso estático necesario para el diseño y la interacción en la interfaz de usuario.
+  - **static**: Stores static files such as CSS, JavaScript, and other static resources necessary for design and user interface interaction.
 
-  - **tests**: Contiene todos los archivos de pruebas unitarias y de integración para la aplicación. Aquí se prueban los diferentes módulos para asegurar su correcto funcionamiento y prevenir errores.
+  - **tests**: Contains unit and integration test files for the application. Here, various modules are tested to ensure proper functioning and to prevent errors.
 
-  - **users**: Esta aplicación dentro del proyecto maneja la lógica relacionada con la autenticación, registro, y gestión de los perfiles de usuario, incluyendo la personalización de cada cuenta en la plataforma.
+  - **users**: Manages logic related to user authentication, registration, and profile management, including personalization for each account on the platform.
 
-  - **views**: Incluye las plantillas y vistas de la aplicación, sirviendo de intermediario entre la lógica de negocio y la representación visual. Aquí se construyen las interfaces que los usuarios ven y con las que interactúan.
+  - **views**: Includes templates and views, serving as intermediaries between business logic and visual representation. Here, interfaces are built for users to see and interact with.
 
-#### Archivos de Configuración y Herramientas
+#### **Configuration Files and Tools**
 
-- **.dockerignore**: Especifica los archivos y carpetas que deben excluirse al construir la imagen Docker de la aplicación, optimizando así el tamaño de la imagen y la eficiencia del despliegue.
+- **.dockerignore**: Specifies files and folders to exclude when building the Docker image for the application, optimizing image size and deployment efficiency.
 
-- **Dockerfile**: Define los pasos necesarios para construir una imagen Docker de **Medallo Oculto**, incluyendo la configuración de dependencias, variables de entorno y el comando de inicio para ejecutar la aplicación en un contenedor.
+- **Dockerfile**: Defines steps necessary to build a Docker image for **Medallo Oculto**, including dependency configuration, environment variables, and start commands to run the application in a container.
 
-- **manage.py**: El archivo de comando principal de Django, que permite ejecutar tareas administrativas como migraciones de base de datos, ejecución de pruebas y lanzamiento del servidor de desarrollo.
+- **manage.py**: The main Django command file, allowing for administrative tasks such as database migrations, test execution, and launching the development server.
 
-- **requirements.txt**: Lista de dependencias necesarias para la aplicación. Aquí se especifican los paquetes y versiones que deben instalarse en el entorno para que la aplicación funcione correctamente.
+- **requirements.txt**: List of necessary dependencies for the application, specifying the packages and versions to install for proper application functionality.
 
-- **venv**: Contiene el entorno virtual del proyecto, donde se instalan las dependencias para aislarlas del sistema operativo y evitar conflictos con otros proyectos.
+- **venv**: Contains the project's virtual environment, where dependencies are installed to isolate them from the operating system and avoid conflicts with other projects.
 
-  - `(entorno virtual)`: Carpeta donde se ubican las librerías y dependencias necesarias para el proyecto. Esto permite reproducir el ambiente de desarrollo de manera consistente en diferentes máquinas.
+  - `(virtual environment)`: Directory containing libraries and dependencies necessary for the project. This allows for a reproducible development environment across different machines.
 
-- **.env**: Archivo de variables de entorno que almacena información sensible, como claves de API, credenciales de base de datos, y configuraciones específicas del entorno.
+- **.env**: Environment variable file storing sensitive information such as API keys, database credentials, and environment-specific configurations.
 
-- **.env.template**: Plantilla del archivo `.env`, utilizada para guiar a los desarrolladores en la configuración de sus variables de entorno locales.
+- **.env.template**: Template for the `.env` file, guiding developers in configuring their local environment variables.
 
-- **.gitignore**: Lista de archivos y carpetas que deben ser excluidos del control de versiones de Git, como archivos de configuración locales, dependencias y el entorno virtual.
+- **.gitignore**: List of files and folders to exclude from Git version control, such as local configuration files, dependencies, and the virtual environment.
 
-- **compose.yaml**: Archivo de configuración para Docker Compose que define y configura los servicios necesarios para la aplicación, facilitando el despliegue y la ejecución de múltiples contenedores en conjunto.
+- **compose.yaml**: Docker Compose configuration file that defines and configures services necessary for the application, facilitating the deployment and execution of multiple containers together.
 
-- **README.md**: Documento que proporciona una introducción al proyecto, instrucciones de instalación, configuración, y despliegue de **Medallo Oculto**. Es el primer punto de referencia para entender y trabajar con el proyecto.
+- **README.md**: Document providing an introduction to the project, installation instructions, configuration, and deployment for **Medallo Oculto**. It is the first reference point for understanding and working with the project.
 
-Esta estructura modular y bien organizada garantiza que **Medallo Oculto** sea una aplicación escalable y fácil de mantener, permitiendo una colaboración eficiente y una rápida implementación en cualquier entorno.
+This modular and well-organized structure ensures that **Medallo Oculto** is a scalable and easy-to-maintain application, enabling efficient collaboration and quick implementation in any environment.
 
+## 4. User Journey
 
-## 4. Ruta para el Usuario
+Flow guide for the end user in the application, describing the different parts and how to navigate through them.
 
-Guía de flujo para el usuario final en la aplicación, describiendo las distintas partes y cómo navegar a través de ellas.
+1. **Home Page**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Vista%20Inicial.jpg) 
 
-1. **Pagina Principal**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Vista%20Inicial.jpg) 
-   
-Con los botones que se encuentran en la parte superior accederemos al resto de las funcionabilidades, por ejemplo, para dar un recorrido completo, supongamos que damos click en el botón "Mi Perfil", entonces, tendríamos la siguiente vista:
+   With the buttons at the top, we can access the rest of the functionalities. For example, to take a complete tour, let’s assume we click on the "My Profile" button; then, we would have the following view:
 
-2. **Mi Perfil**: ![](#)
+2. **My Profile**: ![](#)
 
-Aqui encontraremos Informacion básica del usuario y podremos ver una barra de navegación lateral que nos permitirá desplazarnos a unas cuantas nuevas vistas, para continuar con el recorrido supongamos que damos click a "Lugares de Interés"
+   Here we find the user’s basic information, along with a sidebar navigation menu that allows us to access a few new views. To continue the tour, let's suppose we click on "Places of Interest."
 
-3. **Lugares de Interés**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/CRUD_InteretPlaces.jpg)
+3. **Places of Interest**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/CRUD_InteretPlaces.jpg)
 
-Alli podriamos ver los nombres, descripciones y direcciones de todos los lugares creados de un modo comodo, ademas de tener acceso a poder "ver", "Crear", "Editar" y "Eliminar" cada uno de estos, al eliminar el objeto este desaparece del listado, pero al editar o crear tendriamos esta vista:
+   Here we can see the names, descriptions, and addresses of all the created places in an organized way, along with access to "View," "Create," "Edit," and "Delete" each one. Deleting an item will remove it from the list, while editing or creating will bring us to this view:
 
-4. **Crear/Editar Lugar de interés**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_InteretPlaces.jpg)
+4. **Create/Edit Place of Interest**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_InteretPlaces.jpg)
 
-De manera similar encontraremos Eventos 
+   Similarly, we find Events.
 
-5. **Crear/Editar Eventos**: ![](#)
+5. **Create/Edit Events**: ![](#)
 
-Sin embargo para la correcta creacion de una ruta requerimos de tres vistas conectadas
+   However, for the correct creation of a route, we require three connected views.
 
-6.**Crear Ruta**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Create_route.jpg)
+6. **Create Route**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Create_route.jpg)
 
-para luego añadirle los lugares a la ruta
+   Then, we add places to the route.
 
-7. **Añadir Rutas**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/places_selection_createroute.jpg)
+7. **Add Routes**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/places_selection_createroute.jpg)
 
-y en caso de necesitarlo, editarlos
+   And if needed, edit them.
 
-8. **Editar Rutas**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_route.jpg)
+8. **Edit Routes**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Edit_route.jpg)
 
+### Additional Views
 
-### Vistas adicionales
+1. **Log In View**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Log_In.jpg)
+2. **Sign In View**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Sign_In.jpg)
 
-1. **Vista de Log In**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Log_In.jpg)
-1. **Vista de Sign In**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Sign_In.jpg)
 
