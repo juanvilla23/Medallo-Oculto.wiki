@@ -207,6 +207,6 @@ y en caso de necesitarlo, editarlos
 
 ### Vistas adicionales
 
-1. **Vista de Log In**: ![](#)
-1. **Vista de Sign In**: ![](#)
+1. **Vista de Log In**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Log_In.jpg)
+1. **Vista de Sign In**: ![](https://github.com/juanvilla23/Medallo-Oculto/blob/main/resources/images/Sign_In.jpg)
 
